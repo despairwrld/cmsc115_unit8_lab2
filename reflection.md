@@ -4,7 +4,7 @@
 Addison
 
 ##  GitHub Repository Link:
-[(Insert your repository URL here)](https://github.com/despairwrld/cmsc115_unit8_lab2/tree/main)
+https://github.com/despairwrld/cmsc115_unit8_lab2
 
 ## Iteration 1
 
@@ -31,15 +31,19 @@ Iteration 1: AI-generated implementation
 ## Iteration 2
 
 What changed:
+Replaced the original method with a method that searches the integer array and returns its largest value.
 -
 
 What improved:
+Method now correctly identifies largest number.
 -
 
 What still failed and why:
+Empty array test failed due to the method attempting to access a value that was not there
 -
 
 Commit message:
+Iteration 2: largest value implementation
 -
 
 ---
