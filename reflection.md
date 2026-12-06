@@ -1,23 +1,29 @@
 # Reflection – AI Number Program Lab
 
 ##  Student Name:
-(Enter your name here)
+Addison
 
 ##  GitHub Repository Link:
-(Insert your repository URL here)
+[(Insert your repository URL here)](https://github.com/despairwrld/cmsc115_unit8_lab2/tree/main)
 
 ## Iteration 1
 
 What the AI code does:
+Creates Output: org.opentest4j.AssertionFailedError:
+Expected :9
+Actual   :26
 -
 
 Tests passed/failed:
+3 failed; 1 pass
 -
 
 What surprised you:
+That AI Failed so fast with only a few lines of code
 -
 
 Commit message:
+Iteration 1: AI-generated implementation
 -
 
 ---

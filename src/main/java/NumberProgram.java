@@ -9,6 +9,12 @@ public class NumberProgram {
     }
 
     public static int findResult(int[] values) {
-        return 0;
+        int result = 0;
+
+        for (int i = 0; i < values.length; i++) {
+            result += values[i];
+        }
+
+        return result;
     }
 }
