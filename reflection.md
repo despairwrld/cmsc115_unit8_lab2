@@ -51,15 +51,19 @@ Iteration 2: largest value implementation
 ## Iteration 3
 
 Final behavior:
+All tests now pass and return largest integer.
 -
 
 What was fixed:
+Empty array checking
 -
 
 What you learned:
+I learned AI is not infalliable, as well as the benefit of taking coding slow and testing a segment at a time.
 -
 
 Commit message:
+Iteration 3: final version passing all tests
 -
 
 ---
